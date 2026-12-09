@@ -6,7 +6,7 @@ Python 3 standard library only; fully deterministic (same bytes every run).
 
 import os
 
-JOKE = "I made the Wi-Fi password unguessable, then taped it under the router so nobody would have to guess."
+JOKE = "I finally memorized the Wi-Fi password the morning we changed it."
 
 OUTPUT_PATH = "/output/entry.txt"
 
